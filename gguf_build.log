@@ -1,0 +1,29 @@
+cloning llama.cpp
+Cloning into '/root/llama.cpp'...
+building (cpu)
+total 28024
+drwxr-xr-x  2 root root    4096 Dec 10 05:56 .
+drwxr-xr-x 15 root root    4096 Dec 10 05:53 ..
+lrwxrwxrwx  1 root root      17 Dec 10 05:53 libggml-base.so -> libggml-base.so.1
+lrwxrwxrwx  1 root root      21 Dec 10 05:53 libggml-base.so.1 -> libggml-base.so.1.2.0
+-rwxr-xr-x  1 root root  984136 Dec 10 05:53 libggml-base.so.1.2.0
+lrwxrwxrwx  1 root root      16 Dec 10 05:54 libggml-cpu.so -> libggml-cpu.so.1
+lrwxrwxrwx  1 root root      20 Dec 10 05:54 libggml-cpu.so.1 -> libggml-cpu.so.1.2.0
+-rwxr-xr-x  1 root root 1479552 Dec 10 05:54 libggml-cpu.so.1.2.0
+lrwxrwxrwx  1 root root      12 Dec 10 05:54 libggml.so -> libggml.so.1
+converting to f16 gguf
+    tokens, scores, toktypes = self._create_vocab_sentencepiece()
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/llama.cpp/conversion/base.py", line 2741, in _create_vocab_sentencepiece
+    from sentencepiece import SentencePieceProcessor
+ModuleNotFoundError: No module named 'sentencepiece'
+quantizing Q4_K_M
+version: 1.1.1-dev (build 1, commit d820375)
+built with GNU 13.3.0 for Linux x86_64
+llama_quantize: quantizing '<repo>/models/dpo_f16.gguf' to '<repo>/models/dpo_q4_k_m.gguf' as Q4_K_M
+gguf_init_from_file: failed to open GGUF file '<repo>/models/dpo_f16.gguf' (No such file or directory)
+llama_model_quantize: failed to quantize: llama_model_loader: failed to load model from <repo>/models/dpo_f16.gguf
+llama_quantize: failed to quantize model from '<repo>/models/dpo_f16.gguf'
+ls: cannot access '<repo>/models/*.gguf': No such file or directory
+GGUF_DONE
+EXIT=0

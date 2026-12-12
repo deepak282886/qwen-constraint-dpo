@@ -1,0 +1,25 @@
+2026-12-09:11:46:09 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
+2026-12-09:11:46:09 INFO     [config.evaluate_config:357] Using default fewshot_as_multiturn=True.
+2026-12-09:11:51:16 INFO     [_cli.run:392] Selected Tasks: ['gsm8k']
+2026-12-09:11:51:29 INFO     [evaluator:214] Setting random seed to 42 | Setting numpy seed to 42 | Setting torch manual seed to 42 | Setting fewshot manual seed to 42
+2026-12-09:11:51:29 INFO     [evaluator:239] Initializing hf model, with arguments: {'pretrained': 'Qwen/Qwen2.5-1.5B-Instruct', 'dtype': 'bfloat16', 'trust_remote_code': True}
+2026-12-09:11:52:04 INFO     [models.huggingface:289] Using device 'cuda:0'
+2026-12-09:11:52:05 INFO     [models.huggingface:582] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
+2026-12-09:11:52:31 INFO     [evaluator_utils:472] Selected tasks:
+2026-12-09:11:52:31 INFO     [evaluator_utils:506] Task: gsm8k (gsm8k/gsm8k.yaml)
+2026-12-09:11:52:31 INFO     [evaluator:314] gsm8k: Using gen_kwargs: {'until': ['Question:', '</s>', '<|im_end|>'], 'do_sample': False, 'temperature': 0.0}
+2026-12-09:11:52:31 INFO     [api.task:312] Building contexts for gsm8k on rank 0...
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 188.23it/s]
+2026-12-09:11:52:31 INFO     [evaluator:589] Running generate_until requests
+Running generate_until requests:   0%|          | 0/2 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Running generate_until requests:  50%|█████     | 1/2 [00:04<00:04,  4.72s/it]Running generate_until requests: 100%|██████████| 2/2 [00:04<00:00,  2.36s/it]
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-09:11:52:36 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+hf ({'pretrained': 'Qwen/Qwen2.5-1.5B-Instruct', 'dtype': 'bfloat16'}), gen_kwargs: ({}), limit: 2.0, num_fewshot: None, batch_size: 2
+|Tasks|Version|     Filter     |n-shot|  Metric   |   |Value|   |Stderr|
+|-----|------:|----------------|-----:|-----------|---|----:|---|-----:|
+|gsm8k|      3|flexible-extract|     5|exact_match|↑  |    1|±  |     0|
+|     |       |strict-match    |     5|exact_match|↑  |    1|±  |     0|
+
+EXIT=0

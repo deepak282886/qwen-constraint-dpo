@@ -1,0 +1,31 @@
+server pid 602
+healthy after 452s
+{
+  "1": {
+    "requests": 9,
+    "p50_ms": 1905.0,
+    "p99_ms": 1916.4,
+    "mean_ms": 1836.8,
+    "throughput_tok_s": 67.1,
+    "output_tokens": 1110
+  },
+  "4": {
+    "requests": 36,
+    "p50_ms": 1979.6,
+    "p99_ms": 1993.7,
+    "mean_ms": 1945.2,
+    "throughput_tok_s": 253.6,
+    "output_tokens": 4524
+  },
+  "16": {
+    "requests": 144,
+    "p50_ms": 2130.1,
+    "p99_ms": 2158.1,
+    "mean_ms": 2102.7,
+    "throughput_tok_s": 946.0,
+    "output_tokens": 18180
+  }
+}
+peak VRAM MiB: 7043
+SERVING_DONE_fp16
+EXIT=0

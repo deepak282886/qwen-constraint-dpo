@@ -1,0 +1,22 @@
+[
+ {
+  "train_runtime": 27.5338,
+  "train_samples_per_second": 1.162,
+  "train_steps_per_second": 0.145,
+  "total_flos": 83875650084864.0,
+  "train_loss": 0.6811544299125671,
+  "entropy": 1.0989842377603054,
+  "num_tokens": 9578.0,
+  "logits/chosen": -1.8593617108753593,
+  "logits/rejected": -1.5867534840498465,
+  "mean_token_accuracy": 0.8703559711575508,
+  "rewards/chosen": 0.024656666166265495,
+  "rewards/rejected": 8.438541408395395e-05,
+  "rewards/accuracies": 0.46875,
+  "rewards/margins": 0.024572280985012185,
+  "logps/chosen": -69.782664116472,
+  "logps/rejected": -109.24404102563858,
+  "epoch": 0.5,
+  "step": 4
+ }
+]

@@ -1,0 +1,34 @@
+Generating train split:   0%|          | 0/15011 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 15011/15011 [00:00<00:00, 195429.97 examples/s]
+dolly unique usable instructions: 12942
+{
+  "seed": 42,
+  "requested": 2400,
+  "generated": 2400,
+  "kept": 2400,
+  "removed": 0,
+  "removed_exact": 0,
+  "removed_near_dup": 0,
+  "max_jaccard_vs_ifeval": 0.103,
+  "max_jaccard_vs_gsm8k": 0.031,
+  "method": "normalised exact match OR word 5-gram Jaccard >= 0.6 against IFEval (541) and GSM8K test (1319)",
+  "by_source": {
+    "dolly-15k": 1680,
+    "synthetic": 720
+  },
+  "constraint_type_counts": {
+    "starts_with": 263,
+    "ends_with": 235,
+    "keyword_min": 230,
+    "numbered": 249,
+    "json_keys": 256,
+    "sentences": 266,
+    "uppercase": 268,
+    "keyword_forbidden": 251,
+    "no_commas": 297,
+    "bullets": 287,
+    "words": 277,
+    "quoted_phrase": 269
+  },
+  "avg_constraints_per_prompt": 1.31
+}
+EXIT=0

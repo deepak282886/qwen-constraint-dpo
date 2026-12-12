@@ -1,0 +1,14 @@
+services:
+  demo:
+    build: .
+    image: dpo-constraint-demo:local
+    ports:
+      - "7860:7860"
+    environment:
+      GGUF_PATH: /models/dpo_q4_k_m.gguf
+      N_THREADS: "8"
+      PORT: "7860"
+    volumes:
+      # read-only mount: the 941 MB GGUF stays out of the image layer
+      - ./models:/models:ro
+    restart: unless-stopped

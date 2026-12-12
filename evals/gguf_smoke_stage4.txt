@@ -1,0 +1,22 @@
+GGUF smoke test (Stage 4.1)
+===========================
+
+Artifact : models/dpo_q4_k_m.gguf   941 MB   (Q4_K_M, converted from models/dpo_merged)
+Toolchain: llama.cpp 1.1.1-dev (build 1), CPU-only build (no nvcc in WSL), 8 threads
+Pipeline : convert_hf_to_gguf.py --outtype f16 -> dpo_f16.gguf (2.9 GB) -> llama-quantize Q4_K_M
+
+Command actually run (this llama.cpp build ships completion in `llama-completion`; `llama-cli`
+printed nothing at all with a prompt, so it was not usable here):
+
+    printf 'Explain the water cycle in exactly 25 words.\n' | \
+      ./llama.cpp/build/bin/llama-completion -m /root/dpo_q4.gguf -n 96 --temp 0 -t 8 -st
+
+Prompt  : Explain the water cycle in exactly 25 words.
+Answer  : Water evaporates, condenses into clouds, precipitates as rain, collects in bodies of
+          water, and cycles back to land through evaporation.
+
+Word count of answer: 20 (the constraint asked for 25)
+Decode speed: 38.9 tok/s (CPU), prompt eval 195.9 tok/s, model load 1.02 s
+
+Verdict: the GGUF loads and answers coherently on CPU. It still misses exact word counts, which is
+the same failure mode measured on IFEval and in the 50-prompt reward check.

@@ -1,0 +1,26 @@
+{
+  "1": {
+    "requests": 9,
+    "p50_ms": 940.1,
+    "p99_ms": 999.9,
+    "mean_ms": 878.7,
+    "throughput_tok_s": 133.9,
+    "output_tokens": 1059
+  },
+  "4": {
+    "requests": 36,
+    "p50_ms": 961.8,
+    "p99_ms": 977.0,
+    "mean_ms": 921.9,
+    "throughput_tok_s": 511.5,
+    "output_tokens": 4422
+  },
+  "16": {
+    "requests": 144,
+    "p50_ms": 1093.3,
+    "p99_ms": 1107.1,
+    "mean_ms": 1057.1,
+    "throughput_tok_s": 1819.4,
+    "output_tokens": 17874
+  }
+}

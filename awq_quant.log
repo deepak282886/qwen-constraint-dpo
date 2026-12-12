@@ -1,0 +1,25 @@
+using AWQModifier from llmcompressor.modifiers.awq
+using oneshot from llmcompressor
+`torch_dtype` is deprecated! Use `dtype` instead!
+Using the latest cached version of the dataset since databricks/databricks-dolly-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/databricks___databricks-dolly-15k/default/0.0.0/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a (last modified on Wed Dec  9 17:46:48 2026).
+calibration samples: 128
+2026-12-10T05:05:56.004129+0000 | __init__ | WARNING - Disabling tokenizer parallelism due to threading conflict between FastTokenizer and Datasets. Set TOKENIZERS_PARALLELISM=false to suppress this warning.
+Traceback (most recent call last):
+  File "<repo>/scripts/quantize_awq.py", line 80, in <module>
+    main()
+  File "<repo>/scripts/quantize_awq.py", line 69, in main
+    oneshot(model=model, dataset=calib, recipe=recipe, max_seq_length=512,
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/entrypoints/oneshot.py", line 410, in oneshot
+    one_shot = Oneshot(**local_args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/entrypoints/oneshot.py", line 159, in __init__
+    model_args, dataset_args, recipe_args, output_dir = parse_args(**kwargs)
+                                                        ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/args/utils.py", line 48, in parse_args
+    parsed_args = parser.parse_dict(kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/venv_q/lib/python3.11/site-packages/transformers/hf_argparser.py", line 383, in parse_dict
+    raise ValueError(f"Some keys are not used by the HfArgumentParser: {sorted(unused_keys)}")
+ValueError: Some keys are not used by the HfArgumentParser: ['processing_class']
+EXIT=0

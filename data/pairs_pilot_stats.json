@@ -1,0 +1,28 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "prompts_in": 48,
+  "pairs_out": 19,
+  "greedy_pass": 21,
+  "greedy_pass_rate": 0.438,
+  "real_model_failures_used_as_rejected": 1,
+  "scripted_violations_used_as_rejected": 18,
+  "dropped_no_valid_chosen": 29,
+  "mean_words_chosen": 76.4,
+  "mean_words_rejected": 71.9,
+  "by_first_constraint_type": {
+    "starts_with": 1,
+    "numbered": 2,
+    "uppercase": 4,
+    "keyword_forbidden": 6,
+    "bullets": 4,
+    "ends_with": 1,
+    "words": 1
+  },
+  "wall_clock_min": 2.2,
+  "seed": 42,
+  "decoding": {
+    "chosen": "greedy",
+    "sampled_attempt": "T=0.9 top_p=0.95 top_k=50",
+    "max_new_tokens": 256
+  }
+}

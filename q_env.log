@@ -1,0 +1,12 @@
+Using CPython 3.11.18
+Creating virtual environment at: venv_q
+Activate with: source venv_q/bin/activate
+ + triton==3.2.0
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + xxhash==4.1.0
+ + yarl==1.25.1
+llmcompressor 0.10.0.5 transformers 4.57.1 torch 2.10.0+cu128
+QENV_DONE
+EXIT=0

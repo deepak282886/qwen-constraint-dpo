@@ -1,0 +1,13 @@
+app pid 1812
+HTTP 200 after 6s
+Gradio app test (Stage 4.2)
+backend : llama.cpp CPU via llama-cpp-python, GGUF Q4_K_M (941 MB)
+cmd     : GGUF_PATH=/root/dpo_q4.gguf PORT=7860 python app.py
+http    : 200
+title   : 
+
+prompt  : Explain the water cycle to a beginner. Answer in exactly 30 words.
+answer  : The water cycle is like a loop where water changes from liquid to gas to liquid again, moving around the Earth through evaporation, condensation, precipitation, and collection.
+stats   : 34 tokens in 3.51s — 9.7 tok/s — backend: llama.cpp (CPU, GGUF)
+APP_TEST_DONE
+EXIT=0

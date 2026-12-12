@@ -1,0 +1,3 @@
+model: <repo>/models/dpo_q4_k_m.gguf  (941M)
+cmd: llama-cli -m dpo_q4_k_m.gguf -p '<prompt>' -n 96 --temp 0 -no-cnv
+

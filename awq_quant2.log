@@ -1,0 +1,30 @@
+using AWQModifier from llmcompressor.modifiers.awq
+using oneshot from llmcompressor
+`torch_dtype` is deprecated! Use `dtype` instead!
+Using the latest cached version of the dataset since databricks/databricks-dolly-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/databricks___databricks-dolly-15k/default/0.0.0/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a (last modified on Wed Dec  9 17:46:48 2026).
+calibration samples: 128
+Traceback (most recent call last):
+  File "<repo>/scripts/quantize_awq.py", line 80, in <module>
+    main()
+  File "<repo>/scripts/quantize_awq.py", line 69, in main
+    oneshot(model=model, dataset=calib, recipe=recipe, max_seq_length=512,
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/entrypoints/oneshot.py", line 411, in oneshot
+    one_shot()
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/entrypoints/oneshot.py", line 185, in __call__
+    calibration_dataloader = get_calibration_dataloader(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/datasets/utils.py", line 114, in get_calibration_dataloader
+    datasets = get_processed_dataset(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/datasets/utils.py", line 91, in get_processed_dataset
+    tokenized_datasets[split_name] = dataset_manager(add_labels=do_train)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/transformers/data/base.py", line 101, in __call__
+    logger.debug(f"Raw dataset: {get_columns(dataset)}")
+                                 ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/venv_q/lib/python3.11/site-packages/llmcompressor/transformers/data/base.py", line 347, in get_columns
+    column_names = dataset.column_names
+                   ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'column_names'
+EXIT=0

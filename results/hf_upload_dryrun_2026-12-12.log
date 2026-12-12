@@ -1,0 +1,13 @@
+repo: Deepakyadav28/qwen2.5-1.5b-dpo-constraints  private=False  upload=no (dry run)
+  OK  README.md                                            0.0 MB
+  OK  dpo_merged/config.json                               0.0 MB
+  OK  dpo_merged/model.safetensors                      3087.5 MB
+  OK  dpo_merged/tokenizer.json                           11.4 MB
+  OK  dpo_merged/tokenizer_config.json                     0.0 MB
+  OK  dpo_merged/chat_template.jinja                       0.0 MB
+  OK  dpo_q4_k_m.gguf                                    986.0 MB
+  OK  dpo_awq/config.json                                  0.0 MB
+  OK  dpo_awq/model.safetensors                         1147.8 MB
+  OK  dpo_awq/recipe.yaml                                  0.0 MB
+
+dry run: nothing uploaded. Re-run with --yes after reviewing MODEL_CARD.md.

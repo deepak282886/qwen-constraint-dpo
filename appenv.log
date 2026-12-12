@@ -1,0 +1,15 @@
+Using CPython 3.11.18
+Creating virtual environment at: /root/venvs/app
+Activate with: source /root/venvs/app/bin/activate
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + uvicorn==0.56.0
+--- building llama-cpp-python (compiles, ~5-10 min) ---
+      Built llama-cpp-python==0.3.38
+Prepared 1 package in 1m 37s
+Installed 2 packages in 3ms
+ + diskcache==5.6.3
+ + llama-cpp-python==0.3.38
+gradio 6.33.0 | llama_cpp 0.3.38
+APPENV_DONE
+EXIT=0

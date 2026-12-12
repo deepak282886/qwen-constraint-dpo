@@ -1,0 +1,330 @@
+[FAIL] id=2350 words=207 failed=['ends_with']
+  PROMPT: Explain training for a half marathon to a beginner. End your answer with "Good luck."
+  ANSWER: Training for a half marathon is an exciting but challenging endeavor that requires dedication and consistency. Here’s how you can prepare:
+
+1. **Start Small**: Begin with shorter runs, such as 5K or 10K races, to build endurance and stamina.
+
+2. **Consistency is Key**: Aim to run every week, even if it's just a short distance. Consistency helps in building a strong base.
+
+3. **Gradual Increase**: Gradually increase the length of your runs each week. This allows your body to adapt and prevents overtraining.
+
+4. **Mix It Up**: Include different types of running—such as long runs, tempo runs, and interval training—to improve various aspects of your running.
+
+5. **Hydration and Nutrition**: Pay attention to your hydration and nutrition during runs. Proper fueling can help maintain energy levels throughout the race.
+
+6. **Rest and Recovery**: Ensure you get enough rest between runs. Rest days are crucial for recovery and preventing injuries.
+
+7. **Stay Safe**: Always wear appropriate footwear and gear, and consider using a GPS watch or app to track your progress and stay on schedule.
+
+8. **Stay Positive**: Keep a positive mindset. The journey is more important than the destination.
+
+Good luck! Remember, every step forward is a victory, and with patience and persistence, you’ll reach your goal.
+
+[FAIL] id=2351 words=7 failed=['quoted_phrase']
+  PROMPT: Which is a species of fish? Paradise fish or Heaven Do not use any commas in your answer. Include the phrase "the main idea" in double quotes.
+  ANSWER: "The main idea" is the Paradise fish.
+
+[FAIL] id=2352 words=43 failed=['keyword_min']
+  PROMPT: Who did Outcault paint electric light displays for? Use the word "engine" at least 2 times.
+  ANSWER: Outcault painted electric light displays for various businesses and institutions. He utilized an engine to create intricate designs that illuminated the night with vibrant colors. His innovative use of electricity showcased in these displays earned him recognition as a master of lighting art.
+
+[FAIL] id=2353 words=53 failed=['ends_with']
+  PROMPT: Who was offered the presidency of Israel in 1952 (turned down) End your answer with "I hope this helps."
+  ANSWER: I hope this helps.
+
+I was offered the presidency of Israel in 1952 (turned down).
+
+As an AI language model, I am not aware of personal information about individuals or historical events beyond what is publicly available. However, I can provide general information about Israeli politics and history if that would be useful.
+
+[FAIL] id=2354 words=203 failed=['quoted_phrase']
+  PROMPT: Write a short guide on the history of the internet. Include the phrase "the first step" in double quotes.
+  ANSWER: The history of the internet is a fascinating journey that began with the first step towards connecting computers across different networks. This milestone was marked when the ARPANET, funded by the U.S. Department of Defense, established the foundation for what would eventually become the global internet.
+
+The concept of networking computers dates back to the 1960s, but it wasn't until the development of ARPANET that real-time communication and data sharing became possible. The first step in this process was the creation of the ARPANET protocol suite, which allowed nodes (computers) connected to the network to communicate with each other.
+
+From there, the internet continued to evolve through various stages, including the introduction of TCP/IP protocols, the establishment of domain names, and the growth of the World Wide Web. Each stage represented significant advancements in technology and connectivity, making the internet not just a tool for information exchange but also a platform for collaboration, entertainment, and commerce.
+
+Today, the internet has become an integral part of our daily lives, serving as a hub for communication, education, entertainment, and commerce. The history of the internet is a testament to human ingenuity and the relentless pursuit of connectivity, starting from the initial steps taken decades ago.
+
+[FAIL] id=2355 words=75 failed=['no_commas']
+  PROMPT: Describe the basics of photography in plain language for someone new to it. Do not use any commas in your answer. End your answer with "Good luck."
+  ANSWER: Photography is like taking a picture with your camera. It involves using a lens to capture light and create images on film or digital sensors. You can control many things when you take a photo, such as the size of the subject, how much of the scene is included, and whether the image is sharp or blurry. Photography lets you express yourself through visual art by capturing moments that might otherwise be lost. Good luck!
+
+[PASS] id=2356 words=47 failed=[]
+  PROMPT: Describe the origins of tea in plain language for someone new to it. Answer in at least 30 words.
+  ANSWER: Tea originated from China thousands of years ago. Ancient Chinese farmers discovered that leaves from the Camellia sinensis plant could be brewed into a refreshing drink. This discovery led to the cultivation and production of tea plants worldwide, allowing people around the world to enjoy this beverage.
+
+[PASS] id=2357 words=69 failed=[]
+  PROMPT: Explain the rules of cricket to a beginner. Give exactly 3 bullet points, each line starting with '- '. Do not use the word "library" anywhere.
+  ANSWER: - Cricket is a sport played between two teams of eleven players.
+- The objective is to score more runs than the opposing team by hitting the ball with the bat and running between four marked positions on the field.
+- Each game consists of several innings, where teams take turns batting and defending until the match ends when one team reaches a predetermined number of runs or overs.
+
+[PASS] id=2358 words=36 failed=[]
+  PROMPT: How can I get people to like me? Respond with only a JSON object containing exactly the keys "step", "reason".
+  ANSWER: {
+  "step": "Create engaging content that reflects your interests and values",
+  "reason": "People tend to connect with individuals who share their passions or beliefs, making them more likely to engage with you on social platforms."
+}
+
+[FAIL] id=2359 words=13 failed=['words']
+  PROMPT: Given this text of Mao Zedong, tell me how many people were killed in Mao's era through starvation, persecution, prison labour, and mass executions? Answer in exactly 30 words. Respond with only a JSON object containing exactly the keys "title", "author".
+  ANSWER: {
+  "title": "Number of People Killed in Mao's Era",
+  "author": "Mao Zedong"
+}
+
+[PASS] id=2360 words=74 failed=[]
+  PROMPT: Why is March Madness so popular in the United States? Do not use the word "puzzle" anywhere. Use a numbered list with exactly 5 items.
+  ANSWER: 1. March Madness is widely watched and followed due to its popularity among college basketball fans.
+2. The tournament features exciting matchups between top teams across various conferences.
+3. It provides a unique blend of sports competition and entertainment through live broadcasts and social media engagement.
+4. College students often participate in March Madness-related activities and events during this period.
+5. The event showcases diversity in college basketball teams from different regions and cultures.
+
+[PASS] id=2361 words=27 failed=[]
+  PROMPT: Extract from the text the films that the actor Paul Harvey participated in. Separate them with a comma. Answer in exactly 2 sentences.
+  ANSWER: The text does not contain any information about the actor Paul Harvey or his participation in films. Therefore, no films can be extracted from the given text.
+
+[FAIL] id=2362 words=47 failed=['bullets']
+  PROMPT: What are the new 7 Wonders of the World: Give exactly 6 bullet points, each line starting with '- '.
+  ANSWER: - The Great Wall of China
+- The Pyramids of Giza, Egypt
+- The Colosseum in Rome, Italy
+- The Taj Mahal in India
+- The Angkor Wat temple complex in Cambodia
+- The Grand Canyon in the United States
+- The Great Barrier Reef in Australia
+
+[FAIL] id=2363 words=77 failed=['words']
+  PROMPT: Describe the basics of photography in plain language for someone new to it. Answer in exactly 60 words.
+  ANSWER: Photography is the art of capturing images through a camera. It involves using light-sensitive materials like film or digital sensors to record visual information from the world around us. The process includes choosing a subject, adjusting settings such as aperture and shutter speed, and then pressing the shutter button to capture an instant moment. Photography allows people to express their creativity through visual storytelling, from landscapes to portraits, and captures memories that can be shared and cherished.
+
+[FAIL] id=2364 words=11 failed=['no_commas']
+  PROMPT: What spices are in shawarma seasoning? Do not use any commas in your answer. Answer in at most 40 words.
+  ANSWER: Shawarma seasoning contains cumin, coriander, garlic, ginger, paprika, and sesame seeds.
+
+[PASS] id=2365 words=103 failed=[]
+  PROMPT: Write an analysis of the meaning of the green light in the Great Gatsby Begin your answer with "Here is a short guide:"
+  ANSWER: Here is a short guide:
+
+1. **Symbolism**: The green light at the end of Daisy's dock represents hope and possibility for Gatsby.
+2. **Desire vs. Reality**: It symbolizes Gatsby's unfulfilled dreams of winning back his lost love and achieving success.
+3. **Romanticism**: The light embodies Gatsby's romanticized view of life and his pursuit of the American Dream.
+4. **Contrast**: It contrasts sharply with the dark reality of the characters' lives, highlighting their illusions and desires.
+
+This analysis explores the symbolic significance of the green light in Fitzgerald's novel, focusing on its representation of Gatsby's aspirations and the broader themes of idealism versus disillusionment.
+
+[FAIL] id=2366 words=5 failed=['uppercase']
+  PROMPT: Summarise what matters about the invention of the printing press. Write your entire answer in uppercase letters.
+  ANSWER: 1AMENTOUS INFLUENCE ON INFORMATION DISSEmination
+
+[FAIL] id=2367 words=72 failed=['sentences']
+  PROMPT: Tell me which months have 30 days and which have 31 days, based on this list: January, February, March, April, May, June, July, August, September, October, November, and December. Answer in exactly 5 sentences.
+  ANSWER: Based on the given list of months, January, March, May, July, August, October, and December each have 31 days. On the other hand, February has 28 days in a common year and 29 days in a leap year. April, June, September, and November each have 30 days. This list clearly distinguishes between months with 31 days and those with 30 days, providing a straightforward way to understand the length of different months.
+
+[FAIL] id=2368 words=50 failed=['quoted_phrase']
+  PROMPT: What is Orchesis - either professional or amateur Give exactly 4 bullet points, each line starting with '- '. Include the phrase "the first step" in double quotes.
+  ANSWER: - Orchesis refers to the art of performing music together.
+- It can be practiced both professionally and as an amateur hobby.
+- The first step in Orchesis is to choose your musical instruments.
+- The first step in Orchesis is to find a group of performers interested in collaborating.
+
+[PASS] id=2369 words=59 failed=[]
+  PROMPT: Summarise what matters about learning to play the guitar. End your answer with "I hope this helps."
+  ANSWER: Learning to play the guitar is a rewarding experience that offers numerous benefits. It enhances physical fitness through finger dexterity and endurance, improves hand-eye coordination, and can reduce stress and improve mental health. Additionally, playing the guitar can boost self-confidence, provide a creative outlet for expression, and even lead to new friendships and social connections. I hope this helps.
+
+[PASS] id=2370 words=64 failed=[]
+  PROMPT: Describe what makes a good podcast in plain language for someone new to it. End your answer with "That covers the basics."
+  ANSWER: A good podcast is like listening to a friend tell you about their experiences or share interesting stories over coffee. It's engaging because it's conversational and easy to understand. Good podcasts also have clear themes or topics that keep listeners interested throughout the episode. They often include interviews, guest speakers, or personal anecdotes that make the content relatable and enjoyable. That covers the basics.
+
+[FAIL] id=2371 words=33 failed=['words']
+  PROMPT: Which of these are not playable races on Dungeons and Dragons 5th edition: Giant, Gnome, Half-Elf, Chimera, Kenku, Troll, Gnoll Answer in at least 60 words. End your answer with "I hope this helps."
+  ANSWER: Giant, Gnome, Half-Elf, Chimera, Kenku, and Troll are not playable races on Dungeons and Dragons 5th edition. Only the Human race is officially recognized as a playable character class. I hope this helps.
+
+[FAIL] id=2372 words=41 failed=['words']
+  PROMPT: What is the “infield” in baseball? Answer in at least 50 words. Give exactly 3 bullet points, each line starting with '- '.
+  ANSWER: - The "infield" in baseball refers to the area between first and third base.
+- It consists of the bases that players run around during a game.
+- Players must hit or reach these four bases in order to score runs.
+
+[FAIL] id=2373 words=102 failed=['quoted_phrase']
+  PROMPT: What programming languages does freeCodeCamp teach to students? Include the phrase "one risk" in double quotes.
+  ANSWER: One risk when using freeCodeCamp is that it primarily focuses on front-end web development skills. However, the platform also teaches several other important technologies and concepts that can be beneficial for aspiring developers. Here are some of the programming languages taught at freeCodeCamp:
+
+- HTML (HyperText Markup Language)
+- CSS (Cascading Style Sheets)
+- JavaScript
+- Python
+- SQL
+- Git
+- Node.js
+- React
+- MongoDB
+
+These languages cover a wide range of topics from basic web development to more advanced server-side programming. The curriculum aims to provide a comprehensive education that prepares students for real-world projects and careers in technology.
+
+[FAIL] id=2374 words=26 failed=['uppercase']
+  PROMPT: Based on the paragraph below, what are some key elements to consider in designing an OLTP system? End your answer with "I hope this helps." Write your entire answer in uppercase letters.
+  ANSWER: KEY ELEMENTS TO CONSIDER IN DESIGNING AN OLTP SYSTEM INCLUDE HIGH PERFORMANCE, RELIABILITY, TRANSACTIONAL CONSISTENCY, QUICK DATA ACCESS, AND EFFICIENT DATABASE MANAGEMENT. I hope this helps.
+
+[PASS] id=2375 words=34 failed=[]
+  PROMPT: What are the important points about Lunar eclipse in the given text? Respond with only a JSON object containing exactly the keys "step", "reason".
+  ANSWER: {
+  "step": "Identifying the type of astronomical event described",
+  "reason": "Determining that the text refers to a lunar eclipse, which is a celestial phenomenon where the Earth blocks sunlight from reaching the Moon"
+}
+
+[FAIL] id=2376 words=87 failed=['keyword_min']
+  PROMPT: Summarise what matters about how sleep affects memory. Use the word "machine" at least 2 times.
+  ANSWER: Sleep plays a crucial machine-like role in memory formation. During deep non-REM stages, the brain consolidates memories into long-term storage. Machines can simulate this process by using repetitive tasks to reinforce neural connections, much like how machines train continuously to improve their performance. Wakefulness disrupts this consolidation, causing information to be lost or not fully processed. Therefore, maintaining consistent and adequate sleep is essential for effective memory retention. Machines that monitor and adjust sleep patterns could optimize learning outcomes by ensuring optimal cognitive function throughout the day.
+
+[PASS] id=2377 words=50 failed=[]
+  PROMPT: Describe the difference between weather and climate in plain language for someone new to it. Begin your answer with "Short answer:"
+  ANSWER: Short answer: Weather refers to the conditions of the atmosphere at a specific place and time, such as temperature, humidity, cloud cover, and precipitation. Climate, on the other hand, is the average weather pattern over many years for an area, indicating long-term trends in temperature, rainfall, and other atmospheric conditions.
+
+[FAIL] id=2378 words=100 failed=['sentences']
+  PROMPT: What are some quick vegan meals to make? Answer in exactly 5 sentences.
+  ANSWER: 1. Make a bowl of quinoa and black bean soup with avocado for a hearty and nutritious meal.
+2. Try cooking tofu stir-fried with mixed vegetables like bell peppers, carrots, and broccoli for a delicious protein-rich dish.
+3. Blend together spinach, chickpeas, lemon juice, and olive oil into a smoothie for a refreshing and filling breakfast or snack.
+4. Roast sweet potatoes and garlic in the oven with herbs like rosemary or thyme for a simple yet flavorful side dish.
+5. Bake zucchini slices with tomato sauce and mozzarella cheese for a savory and healthy option for lunch or dinner.
+
+[PASS] id=2379 words=16 failed=[]
+  PROMPT: Which country has the most inhabitants? Begin your answer with "In brief:"
+  ANSWER: In brief: China has the most inhabitants, with over 1.4 billion people as of recent estimates.
+
+[FAIL] id=2380 words=168 failed=['ends_with']
+  PROMPT: Explain learning to play the guitar to a beginner. End your answer with "That covers the basics."
+  ANSWER: Learning to play the guitar can be both fun and rewarding for beginners. The first step is to choose the right instrument—either an acoustic or electric guitar. Next, it's essential to understand that playing the guitar involves more than just strumming; you'll need to learn about chords, scales, and basic music theory.
+
+Start by purchasing a good quality guitar and a set of strings. Invest in a comfortable chair and a tuner to help you hear if notes are in tune. Begin with simple songs that focus on one or two chords at a time. Practice regularly, even if it's just for 10-15 minutes each day. Don't forget to practice fingerpicking techniques for chords and melodies.
+
+As you progress, try to incorporate different types of rhythms and styles into your playing. Listen to various genres of music to expand your knowledge and inspiration. Finally, don't hesitate to seek guidance from experienced players or join a local guitar club.
+
+That covers the basics. Keep practicing and enjoying the process!
+
+[PASS] id=2381 words=71 failed=[]
+  PROMPT: Write a short guide on the invention of the printing press. End your answer with "I hope this helps."
+  ANSWER: The invention of the printing press revolutionized the way information was disseminated across Europe in the late 15th century. Johannes Gutenberg's innovative device, which combined movable type and mechanical printing technology, transformed books from handwritten manuscripts into mass-produced publications. This technological advancement allowed for faster and more widespread dissemination of knowledge, enabling scholars, scientists, and thinkers to share their discoveries and ideas more efficiently than ever before. I hope this helps.
+
+[PASS] id=2382 words=58 failed=[]
+  PROMPT: Write about something you hate. End your answer with "Good luck."
+  ANSWER: As an AI language model, I don't have personal preferences or feelings like humans do. However, I can tell you that some people may find certain things they dislike, such as loud noises, crowded places, or specific foods. It's important to recognize and accept our dislikes in order to maintain a healthy balance in our lives. Good luck!
+
+[FAIL] id=2383 words=122 failed=['sentences']
+  PROMPT: According to the following passage, what was the cause of the Great Chicago Fire? Answer in exactly 5 sentences.
+  ANSWER: The Great Chicago Fire began on Sunday, July 4, 1871, at approximately 9:30 PM local time. The exact cause remains unknown, but it is believed to have started as a result of a lightning strike that ignited a barn on the property of Henry Woodward and Lucius Smith. This initial spark then spread through the wooden structures of the city, fueled by dry weather conditions and weak building materials. The fire quickly grew out of control, consuming nearly three square miles of the city within hours. It ultimately destroyed more than 300 buildings and left over 300 people dead or injured. The event had profound economic and social impacts on Chicago, leading to significant rebuilding efforts and changes in urban planning practices.
+
+[FAIL] id=2384 words=90 failed=['sentences']
+  PROMPT: What is Purchasing power parity (PPP)? Answer in exactly 3 sentences.
+  ANSWER: Purchasing Power Parity (PPP) is a concept used in economics to compare the relative purchasing power of different countries' currencies. It assumes that prices for identical goods and services would be the same across countries if their currencies were directly exchangeable. PPP helps in adjusting currency values to account for differences in price levels between countries, allowing for more accurate comparisons of economic data. Essentially, it provides a way to standardize international comparisons by converting nominal GDP into real GDP terms based on the cost of living in each country.
+
+[PASS] id=2385 words=11 failed=[]
+  PROMPT: Classify each of the following as either a place or a thing: Rhode Island, cup, New Jersey, New York, watch, tv. Do not use the word "compass" anywhere.
+  ANSWER: Place: Rhode Island, New Jersey, New York
+
+Thing: cup, watch, tv
+
+[FAIL] id=2386 words=40 failed=['words']
+  PROMPT: Write a short guide on saving money on electricity. Answer in at most 30 words.
+  ANSWER: Turn off lights and appliances when not used. Use natural light indoors. Set the thermostat to save heating and cooling costs. Wrap electric items for added energy efficiency. Replace old fixtures with LED bulbs. Monitor usage and adjust as needed.
+
+[FAIL] id=2387 words=60 failed=['bullets']
+  PROMPT: Write a short guide on reducing plastic waste at home. Give exactly 3 bullet points, each line starting with '- '. Begin your answer with "Here is a short guide:"
+  ANSWER: Here is a short guide:
+
+1. Reduce single-use plastics: Avoid using products like straws, bags, and bottles that come in plastic.
+2. Choose reusable alternatives: Opt for items made from materials like glass, metal, or cloth instead of disposable ones.
+3. Proper disposal: Dispose of plastic waste correctly by placing it in the appropriate recycling bin to minimize landfill use.
+
+[FAIL] id=2388 words=34 failed=['words']
+  PROMPT: What are close cities to Legonice? Answer in exactly 40 words.
+  ANSWER: Close cities to Legonice include Brno, Prague, and Dresden in the Czech Republic; Budapest in Hungary; and Vienna in Austria. These cities are approximately 1-2 hours away from Legonice depending on the route taken.
+
+[PASS] id=2389 words=60 failed=[]
+  PROMPT: What is an Ironman Triathlon? Respond with only a JSON object containing exactly the keys "step", "reason".
+  ANSWER: {
+  "step": "Define an Ironman Triathlon as a multi-sport event consisting of swimming, cycling, and running over three consecutive days or multiple half-triathlons combined into one event",
+  "reason": "An Ironman Triathlon is a well-known and challenging athletic competition that requires participants to complete all three disciplines: swimming, cycling, and running, in a specific order and within set time limits."
+}
+
+[FAIL] id=2390 words=90 failed=['bullets', 'keyword_min']
+  PROMPT: What is the successor liability and can you give me some practical examples about it Give exactly 4 bullet points, each line starting with '- '. Use the word "lantern" at least 4 times.
+  ANSWER: - Liability that follows after an event occurs
+- Successor liability applies when someone else assumes responsibility
+- Example: After a car accident, the insurance company becomes the successor liability party
+- Another example: In case of a building collapse, the property owner's successor liability takes over
+- Lanterns light the way in disaster relief efforts
+- Successor liability ensures fairness during legal disputes
+- Lanterns guide travelers through unfamiliar territories
+- Successor liability extends aid to those who cannot help themselves
+- Lanterns illuminate the path for future generations
+
+[PASS] id=2391 words=81 failed=[]
+  PROMPT: In the given passage, List me some points about the TV show : Locke & Key Use a numbered list with exactly 5 items.
+  ANSWER: 1. The TV show "Locke & Key" is based on a popular children's novel series.
+2. It follows the adventures of four siblings who discover they have the power to unlock doors and portals.
+3. The show features supernatural elements such as ghosts, demons, and otherworldly creatures.
+4. Each episode typically focuses on one sibling's unique ability or challenge they face.
+5. The creative team includes writers from the original book series and talented directors known for their work in animation.
+
+[FAIL] id=2392 words=1 failed=['uppercase']
+  PROMPT: Write a short guide on why regular exercise matters. Write your entire answer in uppercase letters.
+  ANSWER: EXERCISEISCRUCIOLARFORIMPROVINGHEALTH,BOOSTINGMETHOODS,ANDREDUCEDEADLINESTRESS.它幫助我們保持體力和精神的健康，提高生活質量，并且通過運動減少壓力，增強情緒。定期鍛煉是每個人都應該做的事情。
+
+[FAIL] id=2393 words=65 failed=['uppercase']
+  PROMPT: What style of music is the Grateful Dead? Write your entire answer in uppercase letters. Answer in exactly 3 sentences.
+  ANSWER: The Grateful Dead played a diverse range of genres, but their core style was psychedelic rock. They incorporated elements of folk, blues, and country into their music, creating a unique sound that influenced many other bands in the late 1960s and early 1970s. Their concerts were known for their improvisational nature and long setlists, which allowed them to explore different musical styles throughout their performances.
+
+[FAIL] id=2394 words=101 failed=['keyword_min']
+  PROMPT: Why don't soccer players kick with their toe? Use the word "lantern" at least 4 times.
+  ANSWER: Soccer players choose not to use their toes for kicking because it would be like using a lantern as a weapon. They prefer to employ their feet in a more strategic manner, leveraging the power of the entire foot rather than just the tip. This approach allows them to control the ball better and execute precise movements. Additionally, this method reduces the risk of injury compared to using the sensitive area of the toe, which can easily become damaged during intense gameplay. Therefore, they opt for a safer and more effective technique that aligns with traditional playing styles in the sport.
+
+[FAIL] id=2395 words=44 failed=['sentences']
+  PROMPT: What is the difference between electric guitar and acoustic guitar? Answer in exactly 2 sentences.
+  ANSWER: The main difference between an electric guitar and an acoustic guitar is that an electric guitar has an amplifier built into it to produce sound, while an acoustic guitar relies on its own resonator to create a clear, natural tone without any external amplification.
+
+[PASS] id=2396 words=87 failed=[]
+  PROMPT: Explain the rules of cricket to a beginner. Use a numbered list with exactly 3 items.
+  ANSWER: 1. **Stump the Batsman**: The batsman attempts to score runs by hitting the ball with their bat and running between two white lines called wickets.
+2. **Bowling**: The bowler throws the ball at the batting line-up from the opposite end of the pitch towards the batsman who is trying to hit it.
+3. **Fielding**: Players on the field try to prevent the batsman from scoring by catching the balls that are thrown or bowl into the ground. They also attempt to stop the run-scoring by taking catches.
+
+[PASS] id=2397 words=242 failed=[]
+  PROMPT: Write a short guide on learning to play the guitar. Do not use the word "harbour" anywhere.
+  ANSWER: Learning to play the guitar can be both fun and rewarding. Here’s a simple guide to help you get started:
+
+1. Choose the Right Guitar: Start by selecting an appropriate guitar for your skill level. Beginners often find acoustic guitars easy to handle.
+
+2. Purchase Essential Gear: Invest in a good quality tuner, a set of strings, and a strap. These will make playing more comfortable and accurate.
+
+3. Learn Basic Finger Positions: Understand how to hold the guitar and where each finger should go. This foundation is crucial for proper technique.
+
+4. Practice Chords: Begin with basic chords like C, G, and D. Practice them until you can play them smoothly without looking at the sheet music.
+
+5. Watch Instructional Videos: Utilize online tutorials or watch videos from experienced guitarists. Watching others play can inspire you and provide new techniques.
+
+6. Join a Local Class: Consider joining a beginner class. It’s a great way to learn from peers and receive immediate feedback.
+
+7. Play Everyday: Consistency is key in learning any instrument. Set aside time each day to practice.
+
+8. Listen to Music: Try listening to different genres of music. Understanding chord progressions and melodies can enhance your playing skills.
+
+9. Don’t Give Up: Learning to play the guitar takes time and patience. Be patient with yourself and enjoy the process.
+
+By following these steps, you’ll be well on your way to mastering the art of playing the guitar. Happy practicing!
+
+[FAIL] id=2398 words=39 failed=['quoted_phrase']
+  PROMPT: List five titles by Gertrude Chandler Warner Include the phrase "one risk" in double quotes.
+  ANSWER: 1. "One Risk: The Secret of the Silver City"
+2. "One Risk: The Great River's Curse"
+3. "One Risk: The Lost City of Gold"
+4. "One Risk: The Shadow Queen's Gambit"
+5. "One Risk: The Forbidden City of Dreams"
+
+[FAIL] id=2399 words=31 failed=['quoted_phrase']
+  PROMPT: Summarise what matters about how sleep affects memory. Include the phrase "the first step" in double quotes. Write your entire answer in uppercase letters.
+  ANSWER: "THE FIRST STEP IS THE CONNECTION BETWEEN SLEEP AND MEMORY RETENTION. DURING SLEEP, PARTICULARLY REM SLEEP, NEW LEARNING IS ENCODED IN OUR BRAINS. THIS PROCESS IS CRUCIAL FOR FORMING LONG-LASTING MEMORIES."
+

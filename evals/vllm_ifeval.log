@@ -1,0 +1,54 @@
+=== fp16vllm : <repo>/models/dpo_merged ===
+INFO 12-10 05:57:58 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 23.34x
+INFO 12-10 05:58:19 [gpu_model_runner.py:1686] Graph capturing finished in 21 secs, took 0.43 GiB
+INFO 12-10 05:58:20 [core.py:159] init engine (profile, create kv cache, warmup model) took 31.90 seconds
+INFO 12-10 05:58:20 [core_client.py:439] Core engine process 0 ready.
+Using the latest cached version of the dataset since google/IFEval couldn't be found on the Hugging Face Hub (offline mode is enabled).
+[2026-12-10 05:58:21] WARNING load.py:825: Using the latest cached version of the dataset since google/IFEval couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/google___if_eval/default/0.0.0/966cd89545d6b6acfd7638bc708b98261ca58e84 (last modified on Wed Dec  9 11:17:56 2026).
+[2026-12-10 05:58:21] WARNING cache.py:95: Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/google___if_eval/default/0.0.0/966cd89545d6b6acfd7638bc708b98261ca58e84 (last modified on Wed Dec  9 11:17:56 2026).
+2026-12-10:05:58:21 INFO     [evaluator_utils:472] Selected tasks:
+2026-12-10:05:58:21 INFO     [evaluator_utils:506] Task: ifeval (ifeval/ifeval.yaml)
+2026-12-10:05:58:21 INFO     [evaluator:314] ifeval: Using gen_kwargs: {'until': [], 'do_sample': False, 'temperature': 0.0, 'max_gen_toks': 1280}
+2026-12-10:05:58:21 INFO     [api.task:312] Building contexts for ifeval on rank 0...
+  0%|          | 0/541 [00:00<?, ?it/s]100%|██████████| 541/541 [00:00<00:00, 22332.96it/s]
+2026-12-10:05:58:21 INFO     [evaluator:589] Running generate_until requests
+Running generate_until requests:   0%|          | 0/541 [00:00<?, ?it/s]Running generate_until requests:   0%|          | 1/541 [00:21<3:09:46, 21.09s/it]Running generate_until requests:  12%|█▏        | 65/541 [00:42<04:24,  1.80it/s] Running generate_until requests:  24%|██▍       | 129/541 [01:03<02:53,  2.37it/s]Running generate_until requests:  36%|███▌      | 193/541 [01:24<02:12,  2.63it/s]Running generate_until requests:  48%|████▊     | 257/541 [01:44<01:41,  2.81it/s]Running generate_until requests:  59%|█████▉    | 321/541 [02:05<01:15,  2.90it/s]Running generate_until requests:  71%|███████   | 385/541 [02:26<00:52,  2.95it/s]Running generate_until requests:  83%|████████▎ | 449/541 [02:47<00:31,  2.96it/s]Running generate_until requests:  95%|█████████▍| 513/541 [03:08<00:09,  3.03it/s]Running generate_until requests: 100%|██████████| 541/541 [03:08<00:00,  2.88it/s]
+2026-12-10:06:01:30 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+2026-12-10:06:01:30 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to <repo>/evals/fp16vllm_ifeval_vllm/__repo____models__dpo_merged/*.jsonl
+vllm ({'pretrained': '<repo>/models/dpo_merged', 'dtype': 'bfloat16', 'max_model_len': 2048, 'gpu_memory_utilization': 0.85}), gen_kwargs: ({}), limit: None, num_fewshot: None, batch_size: 64
+|Tasks |Version|Filter|n-shot|        Metric         |   |Value |   |Stderr|
+|------|------:|------|-----:|-----------------------|---|-----:|---|------|
+|ifeval|      4|none  |     0|inst_level_loose_acc   |↑  |0.6355|±  |   N/A|
+|      |       |none  |     0|inst_level_strict_acc  |↑  |0.5755|±  |   N/A|
+|      |       |none  |     0|prompt_level_loose_acc |↑  |0.5323|±  |0.0215|
+|      |       |none  |     0|prompt_level_strict_acc|↑  |0.4658|±  |0.0215|
+
+=== awq : <repo>/models/dpo_awq ===
+INFO 12-10 06:02:45 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 57.49x
+INFO 12-10 06:03:12 [gpu_model_runner.py:1686] Graph capturing finished in 27 secs, took 0.49 GiB
+INFO 12-10 06:03:12 [core.py:159] init engine (profile, create kv cache, warmup model) took 73.17 seconds
+INFO 12-10 06:03:12 [core_client.py:439] Core engine process 0 ready.
+Using the latest cached version of the dataset since google/IFEval couldn't be found on the Hugging Face Hub (offline mode is enabled).
+[2026-12-10 06:03:13] WARNING load.py:825: Using the latest cached version of the dataset since google/IFEval couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/google___if_eval/default/0.0.0/966cd89545d6b6acfd7638bc708b98261ca58e84 (last modified on Wed Dec  9 11:17:56 2026).
+[2026-12-10 06:03:13] WARNING cache.py:95: Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/google___if_eval/default/0.0.0/966cd89545d6b6acfd7638bc708b98261ca58e84 (last modified on Wed Dec  9 11:17:56 2026).
+2026-12-10:06:03:13 INFO     [evaluator_utils:472] Selected tasks:
+2026-12-10:06:03:13 INFO     [evaluator_utils:506] Task: ifeval (ifeval/ifeval.yaml)
+2026-12-10:06:03:13 INFO     [evaluator:314] ifeval: Using gen_kwargs: {'until': [], 'do_sample': False, 'temperature': 0.0, 'max_gen_toks': 1280}
+2026-12-10:06:03:13 INFO     [api.task:312] Building contexts for ifeval on rank 0...
+  0%|          | 0/541 [00:00<?, ?it/s]100%|██████████| 541/541 [00:00<00:00, 20442.69it/s]
+2026-12-10:06:03:13 INFO     [evaluator:589] Running generate_until requests
+Running generate_until requests:   0%|          | 0/541 [00:00<?, ?it/s]Running generate_until requests:   0%|          | 1/541 [00:11<1:47:48, 11.98s/it]Running generate_until requests:  12%|█▏        | 65/541 [00:24<02:31,  3.15it/s] Running generate_until requests:  24%|██▍       | 129/541 [00:37<01:43,  3.98it/s]Running generate_until requests:  36%|███▌      | 193/541 [00:51<01:22,  4.20it/s]Running generate_until requests:  48%|████▊     | 257/541 [01:03<01:02,  4.55it/s]Running generate_until requests:  59%|█████▉    | 321/541 [01:17<00:47,  4.63it/s]Running generate_until requests:  71%|███████   | 385/541 [01:29<00:32,  4.80it/s]Running generate_until requests:  83%|████████▎ | 449/541 [01:43<00:19,  4.68it/s]Running generate_until requests:  95%|█████████▍| 513/541 [01:57<00:06,  4.64it/s]Running generate_until requests: 100%|██████████| 541/541 [01:57<00:00,  4.59it/s]
+2026-12-10:06:05:13 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+2026-12-10:06:05:13 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to <repo>/evals/awq_ifeval_vllm/__repo____models__dpo_awq/*.jsonl
+vllm ({'pretrained': '<repo>/models/dpo_awq', 'dtype': 'bfloat16', 'max_model_len': 2048, 'gpu_memory_utilization': 0.85}), gen_kwargs: ({}), limit: None, num_fewshot: None, batch_size: 64
+|Tasks |Version|Filter|n-shot|        Metric         |   |Value |   |Stderr|
+|------|------:|------|-----:|-----------------------|---|-----:|---|------|
+|ifeval|      4|none  |     0|inst_level_loose_acc   |↑  |0.5959|±  |   N/A|
+|      |       |none  |     0|inst_level_strict_acc  |↑  |0.5492|±  |   N/A|
+|      |       |none  |     0|prompt_level_loose_acc |↑  |0.4991|±  |0.0215|
+|      |       |none  |     0|prompt_level_strict_acc|↑  |0.4492|±  |0.0214|
+
+VLLM_EVAL_DONE
+EXIT=0

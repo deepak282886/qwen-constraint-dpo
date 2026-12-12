@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "requested": 2400,
+  "generated": 2400,
+  "kept": 2400,
+  "removed": 0,
+  "removed_exact": 0,
+  "removed_near_dup": 0,
+  "max_jaccard_vs_ifeval": 0.103,
+  "max_jaccard_vs_gsm8k": 0.031,
+  "method": "normalised exact match OR word 5-gram Jaccard >= 0.6 against IFEval (541) and GSM8K test (1319)",
+  "by_source": {
+    "dolly-15k": 1680,
+    "synthetic": 720
+  },
+  "constraint_type_counts": {
+    "starts_with": 280,
+    "ends_with": 254,
+    "keyword_min": 252,
+    "numbered": 230,
+    "sentences": 239,
+    "uppercase": 281,
+    "no_commas": 299,
+    "keyword_forbidden": 272,
+    "bullets": 280,
+    "words": 290,
+    "json_keys": 186,
+    "quoted_phrase": 279
+  },
+  "avg_constraints_per_prompt": 1.31
+}

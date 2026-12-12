@@ -1,0 +1,22 @@
+Gradio app test (Stage 4.2)
+backend : llama.cpp CPU via llama-cpp-python, GGUF Q4_K_M (941 MB)
+cmd     : GGUF_PATH=/root/dpo_q4.gguf PORT=7860 python app.py
+http    : 200
+title   : 
+
+prompt  : Explain the water cycle to a beginner. Answer in exactly 30 words.
+answer  : The water cycle is like a loop where water changes from liquid to gas to liquid again, moving around the Earth through evaporation, condensation, precipitation, and collection.
+stats   : 34 tokens in 3.51s — 9.7 tok/s — backend: llama.cpp (CPU, GGUF)
+
+Browser test (real Chrome, session "local-demo", http://127.0.0.1:7860)
+-----------------------------------------------------------------------
+page title   : Qwen2.5-1.5B · DPO constraint follower
+h1           : Qwen2.5-1.5B-Instruct → QLoRA DPO
+controls     : 3 textareas, Generate button, 4 example prompts, "Use via API"
+action       : typed into the prompt box and clicked Generate (headless DOM interaction)
+prompt       : Give exactly 3 bullet points, each starting with '- ', on how to save electricity at home.
+answer       : - Turn off lights when not in use.
+               - Use energy-efficient appliances.
+               - Unplug electronics when not in use to prevent standby power consumption.
+stats        : 29 tokens in 3.22s — 9.0 tok/s — backend: llama.cpp (CPU, GGUF)
+constraint   : 3 bullets, each starting with "- " -> satisfied

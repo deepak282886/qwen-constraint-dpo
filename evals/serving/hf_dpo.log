@@ -1,0 +1,33 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+1 {'requests': 3, 'p50_ms': 3330.2, 'p99_ms': 3366.0, 'mean_ms': 3328.7, 'throughput_tok_s': 37.4, 'output_tokens': 384}
+4 {'requests': 12, 'p50_ms': 9952.4, 'p99_ms': 15543.4, 'mean_ms': 8816.0, 'throughput_tok_s': 36.2, 'output_tokens': 1536}
+16 {'requests': 48, 'p50_ms': 30051.0, 'p99_ms': 54356.9, 'mean_ms': 28651.8, 'throughput_tok_s': 37.9, 'output_tokens': 6144}
+{
+  "1": {
+    "requests": 3,
+    "p50_ms": 3330.2,
+    "p99_ms": 3366.0,
+    "mean_ms": 3328.7,
+    "throughput_tok_s": 37.4,
+    "output_tokens": 384
+  },
+  "4": {
+    "requests": 12,
+    "p50_ms": 9952.4,
+    "p99_ms": 15543.4,
+    "mean_ms": 8816.0,
+    "throughput_tok_s": 36.2,
+    "output_tokens": 1536
+  },
+  "16": {
+    "requests": 48,
+    "p50_ms": 30051.0,
+    "p99_ms": 54356.9,
+    "mean_ms": 28651.8,
+    "throughput_tok_s": 37.9,
+    "output_tokens": 6144
+  },
+  "_peak_vram_gb": 3.02
+}
+EXIT=0

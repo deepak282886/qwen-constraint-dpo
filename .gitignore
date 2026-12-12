@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv*/
+*.egg-info/
+
+# Models / data (never commit weights or corpora)
+models/
+data/raw/
+data/*.jsonl
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+checkpoints/
+
+# Secrets
+.env
+secrets.json
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large transient eval artefacts kept out, per-sample JSONL and logs stay in
+eval_tmp/
+wandb/
+*.log.tmp
+evals/**/samples_*.jsonl
+samples_*.jsonl

@@ -1,0 +1,51 @@
+prompts: 2400
+model loaded, VRAM GB: 1.08
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+160/2400 pairs=69 elapsed=2.8m rate=0.94 prompts/s
+320/2400 pairs=148 elapsed=5.6m rate=0.95 prompts/s
+480/2400 pairs=212 elapsed=8.5m rate=0.94 prompts/s
+640/2400 pairs=279 elapsed=11.4m rate=0.93 prompts/s
+800/2400 pairs=339 elapsed=14.4m rate=0.93 prompts/s
+960/2400 pairs=415 elapsed=17.4m rate=0.92 prompts/s
+1120/2400 pairs=484 elapsed=20.3m rate=0.92 prompts/s
+1280/2400 pairs=542 elapsed=23.1m rate=0.92 prompts/s
+1440/2400 pairs=601 elapsed=25.9m rate=0.93 prompts/s
+1600/2400 pairs=663 elapsed=28.8m rate=0.93 prompts/s
+1760/2400 pairs=737 elapsed=31.5m rate=0.93 prompts/s
+1920/2400 pairs=799 elapsed=34.3m rate=0.93 prompts/s
+2080/2400 pairs=866 elapsed=37.3m rate=0.93 prompts/s
+2240/2400 pairs=940 elapsed=40.1m rate=0.93 prompts/s
+2400/2400 pairs=1003 elapsed=43.0m rate=0.93 prompts/s
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "prompts_in": 2400,
+  "pairs_out": 1003,
+  "greedy_pass": 1046,
+  "greedy_pass_rate": 0.436,
+  "real_model_failures_used_as_rejected": 252,
+  "scripted_violations_used_as_rejected": 751,
+  "dropped_no_valid_chosen": 1397,
+  "mean_words_chosen": 73.2,
+  "mean_words_rejected": 73.7,
+  "by_first_constraint_type": {
+    "starts_with": 164,
+    "numbered": 131,
+    "uppercase": 132,
+    "keyword_forbidden": 168,
+    "bullets": 142,
+    "ends_with": 63,
+    "words": 68,
+    "sentences": 46,
+    "no_commas": 53,
+    "keyword_min": 28,
+    "quoted_phrase": 8
+  },
+  "wall_clock_min": 43.0,
+  "seed": 42,
+  "decoding": {
+    "chosen": "greedy",
+    "sampled_attempt": "T=0.9 top_p=0.95 top_k=50",
+    "max_new_tokens": 256
+  }
+}
+EXIT=0
